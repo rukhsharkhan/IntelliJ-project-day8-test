@@ -120,6 +120,5 @@ public class LineComparison {
             System.out.println("Second line is greater");
         }
 
-        sc.close();
     }
 }
