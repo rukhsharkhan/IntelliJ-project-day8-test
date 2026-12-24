@@ -33,18 +33,30 @@ Reason: The output is L2 start, L3 start, Caught in main, and Done. Division by 
 Actual output: L2 start, L3 start, Caught in main Done
 
 ## Q6
-a. Checked: an outside failure(The railway's booking server doesn't respond) the caller can recover from (retry). 
+a. Checked: an outside failure(The railway's booking server doesn't respond) the caller can recover from (retry).
 
-b. Unchecked: a programming error, fixing the code works. 
+b. Unchecked: a programming error, fixing the code works.
 
-c. Checked: an expected situation(known) the app must handle (waiting list, another train). 
+c. Checked: an expected situation(known) the app must handle.
 
 d. Unchecked: a bug in index handling in 100 we are finding 120.
 
 ## Q7
 
-It does not compile: a.fetch(), fails because the reference type Animal has no fetch(). Without that line, a.sound() prints Woof, the object is a Dog, and overridden methods are chosen at runtime. by using d.fetch() can be call safely;
+It does not compile: a.fetch(), fails because the reference type Animal has no fetch(). Without that line, a.sound() prints Woof, the object is a Dog, and overridden methods are chosen at runtime. by using d.fetch() can be call safely.
 
+## Part A
 
+## A1
 
+Only units above 400 could use a higher rate, and each slab has its own rate. 350 x 4.50 would also charge the free and Rs 2.25 units at Rs 4.50. My code charges the part above a limit, then lowers units to that limit, so no unit is counted twice.
 
+Returning is useful when the amount is used further, for example adding tax or totalling all houses.
+
+## A2
+
+66 most likely means integer division: sum / marks.length done in int. Cast to double.
+
+For {91, 91, 60} the code gives 60. I treat "second highest" as the second highest distinct mark, since both 91s share first place. (If all marks are equal, this code prints Integer.MIN_VALUE, so handle that case if needed.)
+
+Each swap fixes two positions, so half the array is enough. Running to the end swaps everything back to the original order.
